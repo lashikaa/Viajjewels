@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIAJ JEWELS</title>
+    <link rel="icon" type="image/png" href="images/favicon.jpeg">
+    <link rel="apple-touch-icon" href="images/favicon.jpeg">
+    <!-- Google Fonts: Cormorant Garamond for Luxury Serif & Plus Jakarta Sans for clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for WhatsApp, Instagram, Phone & UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Viaj Jewels • Handcrafted High-End Imitation &amp; Heritage Jewellery • Direct Concierge Ordering</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <!--<a href="#" class="brand-logo">VIAJ<span>JEWELS</span></a>-->
+            <a href="#" class="brand-logo-wrap">
+                    <img src="images/logo.jpeg" alt="Viaj Jewels Logo" class="brand-logo-img">
+                    <div class="brand-logo-text">VIAJ<span>JEWELS</span></div>
+                </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#video-reels">Videos</a>
+                <a href="#how-to-order">How to Order</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/447415925890?text=Hello%20Viaj%20Jewelers,%20I%20would%20love%20to%20see%20your%20latest%20jewellery%20catalogue." target="_blank" rel="noopener noreferrer" class="btn-outline-gold">
+                    <i class="fab fa-whatsapp"></i> Concierge
+                </a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">VIAJ JEWELS • NEW ARRIVALS &amp; SETS</span>
+            <h1>Timeless Radiance,<br><em>Artisanally Crafted</em></h1>
+            <p>Explore Viaj Jewels' latest silver-tone and gold-finish necklaces, earrings, rings, bracelets, and sets. Browse the lookbook and order directly via WhatsApp, Instagram, or phone.</p>
+            <div class="hero-buttons">
+                <a href="#collections" class="btn-gold">Explore Designs</a>
+                <a href="#video-reels" class="btn-glass">
+                    <i class="fas fa-play-circle"></i> Watch Showcase Videos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter & Catalogue Section -->
+    <section id="collections" class="collections-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">VIAJ JEWELS LOOKBOOK</span>
+                <h2>Curated Collections</h2>
+                <p>No online checkout required—select any piece to enquire instantly via WhatsApp, Instagram, or Phone.</p>
+            </div>
+
+            <!-- Interactive Category Tabs -->
+            <div class="filter-tabs" role="tablist">
+                <button class="filter-btn active" data-filter="all">All Pieces</button>
+                <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+                <button class="filter-btn" data-filter="earrings">Earrings</button>
+                <button class="filter-btn" data-filter="rings">Rings</button>
+                <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+                <button class="filter-btn" data-filter="combos">Sets &amp; Combos</button>
+            </div>
+
+            <!-- Jewellery Grid (10 Items Matching All Attached Photos) -->
+            <div class="product-grid" id="product-grid">
+
+                <!-- 1. Set: Crimson Heart Necklace & Studs -->
+                <!--<article class="product-card" data-category="combos">
+                    <div class="product-image">
+                        <span class="badge badge-royal">Pendant &amp; Stud Set</span>
+                        <img src="images/red-heart-set.jpg" alt="Crimson Heart Pendant Necklace and Stud Earrings Set" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Crimson Heart Pendant & Stud Set', 'VJ-CB-101', 'Sets & Combos', 'Silver-tone fine chain necklace with a halo heart pendant and matching heart stud earrings in crimson stone.', 'images/red-heart-set.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Sets &amp; Combos</span>
+                            <span class="sku">Code: VJ-CB-101</span>
+                        </div>
+                        <h3>Crimson Heart Pendant &amp; Stud Set</h3>
+                        <p class="product-desc">Silver-tone chain necklace with halo heart pendant and matching heart studs.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Crimson%20Heart%20Pendant%20%26%20Stud%20Set%20(Code:%20VJ-CB-101)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>-->
+
+                <!-- 2. Set: Noir Butterfly Necklace & Studs -->
+                <article class="product-card" data-category="combos">
+                    <div class="product-image">
+                        <span class="badge">New Arrival</span>
+                        <img src="images/black-butterfly-set.jpg" alt="Noir Butterfly Necklace and Stud Earrings Set" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Noir Butterfly Necklace & Stud Set', 'VJ-CB-102', 'Sets & Combos', 'Silver-tone beaded-border black butterfly pendant necklace paired with matching butterfly stud earrings.', 'images/black-butterfly-set.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Sets &amp; Combos</span>
+                            <span class="sku">Code: VJ-CB-102</span>
+                        </div>
+                        <h3>Noir Butterfly Necklace &amp; Stud Set</h3>
+                        <p class="product-desc">Silver-tone black butterfly pendant chain with matching stud earrings.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Noir%20Butterfly%20Necklace%20%26%20Stud%20Set%20(Code:%20VJ-CB-102)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Earrings: Gold Ribbon Bow Studs -->
+                <article class="product-card" data-category="earrings">
+                    <div class="product-image">
+                        <span class="badge">Bestseller</span>
+                        <img src="images/gold-bow-earrings.jpg" alt="Gold Ribbon Bow Stud Earrings" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Gold Ribbon Bow Stud Earrings', 'VJ-ER-201', 'Earrings', 'Sculpted gold-tone ribbon bow stud earrings with flowing tail accents for chic everyday or party styling.', 'images/gold-bow-earrings.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Earrings</span>
+                            <span class="sku">Code: VJ-ER-201</span>
+                        </div>
+                        <h3>Gold Ribbon Bow Stud Earrings</h3>
+                        <p class="product-desc">Sculpted gold-finish ribbon bow studs with graceful tail detail.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Gold%20Ribbon%20Bow%20Stud%20Earrings%20(Code:%20VJ-ER-201)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Rings: Sculpted Gold Wave & Dome Rings -->
+                <article class="product-card" data-category="rings">
+                    <div class="product-image">
+                        <img src="images/gold-sculpted-rings.jpg" alt="Sculpted Gold Wave and Dome Rings" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Sculpted Gold Wave & Dome Rings', 'VJ-RG-301', 'Rings', 'Modern gold-tone statement rings featuring fluid wave contours and a ribbed dome silhouette.', 'images/gold-sculpted-rings.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Rings</span>
+                            <span class="sku">Code: VJ-RG-301</span>
+                        </div>
+                        <h3>Sculpted Gold Wave &amp; Dome Rings</h3>
+                        <p class="product-desc">Contemporary gold-tone wave and ribbed dome rings for statement wear.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Sculpted%20Gold%20Wave%20%26%20Dome%20Rings%20(Code:%20VJ-RG-301)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Bracelets: Textured Gold Floral Cuff -->
+                <article class="product-card" data-category="bracelets">
+                    <div class="product-image">
+                        <span class="badge badge-royal">Statement Cuff</span>
+                        <img src="images/gold-floral-cuff.jpg" alt="Textured Gold Floral Cuff Bracelet" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Textured Gold Floral Cuff Bracelet', 'VJ-BR-401', 'Bracelets', 'Open-style gold-tone cuff bracelet crafted with grooved petal motifs for a rich sculptural look.', 'images/gold-floral-cuff.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Bracelets</span>
+                            <span class="sku">Code: VJ-BR-401</span>
+                        </div>
+                        <h3>Textured Gold Floral Cuff Bracelet</h3>
+                        <p class="product-desc">Gold-tone cuff bracelet with finely grooved floral petal motifs.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Textured%20Gold%20Floral%20Cuff%20Bracelet%20(Code:%20VJ-BR-401)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Bracelets: Daisy & Infinity Gold Chain Bracelets -->
+                <article class="product-card" data-category="bracelets">
+                    <div class="product-image">
+                        <img src="images/gold-daisy-infinity-bracelets.jpg" alt="Daisy Charm and Infinity Gold Chain Bracelets" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Daisy & Infinity Gold Chain Bracelets', 'VJ-BR-402', 'Bracelets', 'Delicate gold-tone chain bracelets featuring daisy flower charm with solitaire accent and triple infinity links.', 'images/gold-daisy-infinity-bracelets.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Bracelets</span>
+                            <span class="sku">Code: VJ-BR-402</span>
+                        </div>
+                        <h3>Daisy &amp; Infinity Gold Chain Bracelets</h3>
+                        <p class="product-desc">Delicate gold-tone chain bracelets with daisy charm and infinity links.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Daisy%20%26%20Infinity%20Gold%20Chain%20Bracelets%20(Code:%20VJ-BR-402)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Necklaces: Gold Clover & Knot Necklaces Duo -->
+                <article class="product-card" data-category="necklaces">
+                    <div class="product-image">
+                        <span class="badge">Layered Pair</span>
+                        <img src="images/gold-clover-knot-necklaces.jpg" alt="Gold Knot and Mother-of-Pearl Clover Necklaces" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Gold Knot & Clover Pendant Necklaces', 'VJ-NK-501', 'Necklaces', 'Gold-tone knot pendant chain paired with a beaded chain necklace and pearl-white clover charm.', 'images/gold-clover-knot-necklaces.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Necklaces</span>
+                            <span class="sku">Code: VJ-NK-501</span>
+                        </div>
+                        <h3>Gold Knot &amp; Clover Pendant Necklaces</h3>
+                        <p class="product-desc">Gold-tone knot chain alongside a beaded chain with pearl clover charm.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Gold%20Knot%20%26%20Clover%20Pendant%20Necklaces%20(Code:%20VJ-NK-501)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Necklaces: Minimalist Gold Knot Chain -->
+                <article class="product-card" data-category="necklaces">
+                    <div class="product-image">
+                        <img src="images/gold-knot-necklace.jpg" alt="Minimalist Gold Twisted Knot Necklace" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Minimalist Gold Twisted Knot Necklace', 'VJ-NK-502', 'Necklaces', 'Sleek gold-tone chain featuring a smooth twisted knot centerpiece for effortless daily elegance.', 'images/gold-knot-necklace.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Necklaces</span>
+                            <span class="sku">Code: VJ-NK-502</span>
+                        </div>
+                        <h3>Minimalist Gold Twisted Knot Necklace</h3>
+                        <p class="product-desc">Fine gold-tone chain with a smooth twisted knot pendant.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Minimalist%20Gold%20Twisted%20Knot%20Necklace%20(Code:%20VJ-NK-502)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Display Tray Set A -->
+                <article class="product-card" data-category="combos">
+                    <div class="product-image">
+                        <span class="badge">Display Edit</span>
+                        <img src="images/tray-showcase-1.jpg" alt="Silver Butterfly and Heart Jewellery Tray Edit" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Butterfly & Heart Silver Edit', 'VJ-CB-103', 'Sets & Combos', 'Curated display pairing the black butterfly necklace and studs alongside the crimson heart necklace and studs.', 'images/tray-showcase-1.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Sets &amp; Combos</span>
+                            <span class="sku">Code: VJ-CB-103</span>
+                        </div>
+                        <h3>Butterfly &amp; Heart Silver Edit</h3>
+                        <p class="product-desc">Curated tray pairing of black butterfly and crimson heart pieces.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Butterfly%20%26%20Heart%20Silver%20Edit%20(Code:%20VJ-CB-103)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. Display Tray Set B -->
+                <article class="product-card" data-category="combos">
+                    <div class="product-image">
+                        <img src="images/tray-showcase-2.jpg" alt="Silver Statement Pendants and Studs Showcase" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="openModal('Silver Pendant & Studs Showcase', 'VJ-CB-104', 'Sets & Combos', 'Complete tray view of silver-tone heart and butterfly pendant necklaces with matching earrings.', 'images/tray-showcase-2.jpg')">
+                                <i class="fas fa-eye"></i> Quick Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="category-label">Sets &amp; Combos</span>
+                            <span class="sku">Code: VJ-CB-104</span>
+                        </div>
+                        <h3>Silver Pendant &amp; Studs Showcase</h3>
+                        <p class="product-desc">Silver-tone heart and butterfly pendant sets displayed on tray.</p>
+                        <div class="order-actions">
+                            <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I'm%20interested%20in%20ordering%20the%20Silver%20Pendant%20%26%20Studs%20Showcase%20(Code:%20VJ-CB-104)." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="action-btn instagram">
+                                <i class="fab fa-instagram"></i> DM
+                            </a>
+                            <a href="tel:+447826521947" class="action-btn call">
+                                <i class="fas fa-phone-alt"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Videos Section (Ready for Your Attached Videos) -->
+    <section id="video-reels" class="videos-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">IN MOTION</span>
+                <h2>Jewellery Showcase Videos</h2>
+                <p>Watch all 7 jewellery clips in motion to inspect sparkle, drape, and finish up close before ordering.</p>
+            </div>
+
+            <div class="videos-grid">
+                <!-- Video 1: Emerald Drop Y-Necklace -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-knot-necklace.jpg">
+                            <source src="videos/emerald-y-necklace.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-101</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 01</span>
+                            <span class="sku">Code: VJ-VD-101</span>
+                        </div>
+                        <h3>Emerald Drop Y-Necklace</h3>
+                        <p>Gold-tone beaded Y-drop necklace accented with green pear-cut stones.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Emerald Drop Y-Necklace%20(Code:%20VJ-VD-101)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 2: Faceted Stone Band Ring -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-sculpted-rings.jpg">
+                            <source src="videos/crystal-eternity-ring.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-102</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 02</span>
+                            <span class="sku">Code: VJ-VD-102</span>
+                        </div>
+                        <h3>Faceted Stone Band Ring</h3>
+                        <p>Faceted clear-stone band ring catching light across every angle.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Faceted Stone Band Ring%20(Code:%20VJ-VD-102)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 3: Daisy & Infinity Bracelets -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-daisy-infinity-bracelets.jpg">
+                            <source src="videos/chain-bracelets-tray.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-103</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 03</span>
+                            <span class="sku">Code: VJ-VD-103</span>
+                        </div>
+                        <h3>Daisy & Infinity Bracelets</h3>
+                        <p>Gold daisy charm and triple infinity chain bracelets on display tray.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Daisy & Infinity Bracelets%20(Code:%20VJ-VD-103)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 4: Daisy & Infinity Chain Detail -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-daisy-infinity-bracelets.jpg">
+                            <source src="videos/bracelets-vertical.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-104</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 04</span>
+                            <span class="sku">Code: VJ-VD-104</span>
+                        </div>
+                        <h3>Daisy & Infinity Chain Detail</h3>
+                        <p>Close-up view of the daisy & solitaire chain and infinity bracelet.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Daisy & Infinity Chain Detail%20(Code:%20VJ-VD-104)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 5: Layered Necklaces Trio -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-clover-knot-necklaces.jpg">
+                            <source src="videos/layered-necklaces-trio.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-105</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 05</span>
+                            <span class="sku">Code: VJ-VD-105</span>
+                        </div>
+                        <h3>Layered Necklaces Trio</h3>
+                        <p>Three-piece gold necklace pairing: stone bar, knot pendant, and emerald Y-drop.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Layered Necklaces Trio%20(Code:%20VJ-VD-105)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 6: Minimalist Gold Knot Pendant -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-knot-necklace.jpg">
+                            <source src="videos/gold-knot-pendant.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-106</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 06</span>
+                            <span class="sku">Code: VJ-VD-106</span>
+                        </div>
+                        <h3>Minimalist Gold Knot Pendant</h3>
+                        <p>Delicate gold chain with a smooth twisted knot centerpiece.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Minimalist Gold Knot Pendant%20(Code:%20VJ-VD-106)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+                <!-- Video 7: Stone Bar Pendant Necklace -->
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata" poster="images/gold-clover-knot-necklaces.jpg">
+                            <source src="videos/bar-stone-necklace.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <span class="video-code-badge">VJ-VD-107</span>
+                    </div>
+                    <div class="video-info">
+                        <div class="product-meta">
+                            <span class="category-label">Showcase Video 07</span>
+                            <span class="sku">Code: VJ-VD-107</span>
+                        </div>
+                        <h3>Stone Bar Pendant Necklace</h3>
+                        <p>Gold-tone chain necklace with a curved clear stone bar accent.</p>
+                        <a href="https://wa.me/447415925890?text=Hi%20Viaj%20Jewelers!%20I%20watched%20Stone Bar Pendant Necklace%20(Code:%20VJ-VD-107)%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="action-btn whatsapp">
+                            <i class="fab fa-whatsapp"></i> Enquire About This Video
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section id="how-to-order" class="steps-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">PERSONAL CONCIERGE</span>
+                <h2>How Direct Ordering Works</h2>
+                <p>At Viaj Jewels, every order is handled personally—no automated carts or payment gateways.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Browse &amp; Note the Code</h3>
+                    <p>Explore our latest necklaces, earrings, rings, bracelets, sets, and videos. Each piece has a unique Viaj Jewels code.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Connect With Us Directly</h3>
+                    <p>Tap the <strong>WhatsApp</strong>, <strong>Instagram DM</strong>, or <strong>Call</strong> button under your favourite design to reach the owner instantly.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Live Video &amp; Dispatch</h3>
+                    <p>Request a live video call to inspect the sparkle and finish up close before confirming delivery details directly with Viaj Jewels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <!--<a href="#" class="brand-logo">VIAJ<span>JEWELS</span></a>-->
+                <a href="#" class="brand-logo-wrap">
+                    <img src="images/logo.jpeg" alt="Viaj Jewels Logo" class="brand-logo-img">
+                    <div class="brand-logo-text">VIAJ<span>JEWELS</span></div>
+                </a>
+                <p>Curated high-end artificial jewellery by Viaj Jewels. Reach out directly for pricing, availability, and custom sets.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="#collections" onclick="filterFromFooter('necklaces')">Necklaces</a></li>
+                    <li><a href="#collections" onclick="filterFromFooter('earrings')">Earrings</a></li>
+                    <li><a href="#collections" onclick="filterFromFooter('rings')">Rings</a></li>
+                    <li><a href="#collections" onclick="filterFromFooter('bracelets')">Bracelets</a></li>
+                    <li><a href="#collections" onclick="filterFromFooter('combos')">Sets &amp; Combos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Order &amp; Enquiries</h4>
+                <p>Available Mon – Sun, 10:00 AM – 8:00 PM</p>
+                <div class="contact-buttons">
+                    <a href="https://wa.me/447415925890" target="_blank" rel="noopener noreferrer" class="contact-pill whatsapp">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                    <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="contact-pill instagram">
+                        <i class="fab fa-instagram"></i> @viajjewels
+                    </a>
+                    <a href="tel:+447826521947" class="contact-pill call">
+                        <i class="fas fa-phone-alt"></i> +44 7826 521947
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Viaj JewelS. Showcase Catalogue Only — Direct Orders via WhatsApp, Instagram &amp; Phone.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/447415925890?text=Hello%20Viaj%20Jewelers,%20I%20am%20browsing%20your%20website%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Quick View Product Modal -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close Modal">&times;</button>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="Jewellery Preview">
+                <div class="modal-details">
+                    <span id="modal-cat" class="category-label">Category</span>
+                    <h3 id="modal-title">Product Title</h3>
+                    <p id="modal-sku" class="sku">Code: VJ-000</p>
+                    <p id="modal-desc" class="modal-description">Description goes here.</p>
+                    <div class="modal-cta-group">
+                        <a id="modal-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold full-width">
+                            <i class="fab fa-whatsapp"></i> Enquire / Order on WhatsApp
+                        </a>
+                        <a href="https://instagram.com/viajjewels" target="_blank" rel="noopener noreferrer" class="btn-outline-dark full-width">
+                            <i class="fab fa-instagram"></i> Message on Instagram
+                        </a>
+                        <a href="tel:+447826521947" class="btn-outline-dark full-width">
+                            <i class="fas fa-phone-alt"></i> Call Owner Directly
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
